@@ -144,7 +144,13 @@ public enum ServerVersion {
      * 
      * @since 2.5.10
      */
-    v26_3(PacketHandler::movement_modern);
+    v26_3(PacketHandler::movement_modern),
+    /**
+     * 26.4
+     * 
+     * @since 2.5.10
+     */
+    v26_4(PacketHandler::movement_modern);
 
     /**
      * Function interface for packet movement handlers
